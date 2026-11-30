@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>LocalShield</title><link rel="stylesheet" href="theme.css">
+<style>body{width:360px;padding:14px}.stack>*+*{margin-top:10px}</style></head>
+<body><div class="stack">
+  <div class="row"><div class="brand"><div class="logo">🛡</div>LocalShield</div><span class="pill"><i class="dot" id="dot"></i><span id="state"></span></span></div>
+  <div class="muted small" id="org"></div>
+  <div class="card"><h3>Secrets kept from AI</h3><div class="hero" id="hero">0</div><div class="muted" id="sub"></div>
+    <div class="cols" id="cols" style="margin-top:12px"></div></div>
+  <div class="card stack">
+    <div class="row"><label for="enabled">Shield</label><input type="checkbox" class="sw" id="enabled"></div>
+    <div class="row"><label for="deep">Deep scan <span class="muted small">names, orgs, addresses</span></label><input type="checkbox" class="sw" id="deep"></div>
+    <div class="muted small" id="deepNote"></div></div>
+  <div class="card"><h3>My blocklist</h3><textarea id="words" placeholder="One word or phrase per line"></textarea>
+    <div class="btns" style="margin-top:8px"><button class="btn" id="save">Save</button><span class="muted small" id="msg" style="align-self:center"></span></div></div>
+  <button class="btn" id="open" style="width:100%">Open full dashboard →</button>
+</div>
+<script src="shared.js"></script><script src="popup.js"></script></body></html>
