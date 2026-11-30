@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "LocalShield",
+  "version": "1.1.0",
+  "description": "Swaps emails, keys, cards and names for placeholders before they reach AI chatbots, then restores them on your screen. Everything runs on your device.",
+  "minimum_chrome_version": "138",
+  "permissions": [
+    "storage",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://copilot.microsoft.com/*",
+        "https://www.perplexity.ai/*"
+      ],
+      "js": [
+        "shared.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "LocalShield",
+    "default_popup": "popup.html"
+  },
+  "storage": {
+    "managed_schema": "schema.json"
+  },
+  "options_page": "dashboard.html"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "orgName": { "type": "string" },
+    "orgBlocklist": { "type": "array", "items": { "type": "string" } },
+    "enforceShield": { "type": "boolean" },
+    "deepScan": { "type": "string", "enum": ["user", "on", "off"] }
+  }
+}
